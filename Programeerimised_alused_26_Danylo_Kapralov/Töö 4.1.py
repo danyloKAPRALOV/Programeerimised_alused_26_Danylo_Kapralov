@@ -101,7 +101,7 @@ while True:
                 paaritud_arvud.append(arv)
     elif valik=="1":
         # 1. Kordustega nimed 🔁
-        Antud on loend, kus nimed korduvad. Koosta programm, mis väljastab nimed ilma kordusteta.
+        # Antud on loend, kus nimed korduvad. Koosta programm, mis väljastab nimed ilma kordusteta.
         nimed = ["Mati" , "Mari", "Mati", "Mari","Mati", "Petro"]
         unikalsed_nimed=[]
         for nimi in nimed:
