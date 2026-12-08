@@ -155,4 +155,6 @@ while True:
             print("Kahanevalt absoluutväärtuse järgi:", tulemus)
         else:
             print("Tundmatu valik!")
+    else:
+        print("Vale valik")
 
