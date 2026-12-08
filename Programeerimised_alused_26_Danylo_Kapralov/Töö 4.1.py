@@ -86,7 +86,7 @@ while True:
         print("Arvud kasvavalt sorteerituna:", sorted(arvud))
         print("Arvud kahanevalt sorteerituna:", sorted(arvud, reverse=True))
     elif valik=="9":
-        #5
+        #5 
         from random import *
         arvud = []
         for i in range(10):
