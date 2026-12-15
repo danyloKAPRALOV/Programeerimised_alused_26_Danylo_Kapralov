@@ -103,7 +103,7 @@ while True:
         # 1. Kordustega nimed 🔁
         # Antud on loend, kus nimed korduvad. Koosta programm, mis väljastab nimed ilma kordusteta.
         nimed = ["Mati" , "Mari", "Mati", "Mari","Mati", "Petro"]
-        unikalsed_nimed=[]
+        unikalsed_nimed=[]#Mati koos indexiga 0 ja lisame Mari koos indexiga 1 ja lisame Petro koos indexiga 2
         for nimi in nimed:
             if nimi not in unikalsed_nimed:
                 unikalsed_nimed.append(nimi)
@@ -158,3 +158,4 @@ while True:
     else:
         print("Vale valik")
 
+            
